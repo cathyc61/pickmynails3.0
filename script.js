@@ -3,34 +3,34 @@ const yourWhatsAppNumber = "85260805756";
     
 const nailStyles = [
   {
-    name: "Winter Frost",
-    description: "Nude pink ombré with icy tips, snowflakes, and a cozy holiday feel.",
-    image: "https://i.imgur.com/eZ3puMO.jpeg"
+    name: "Berry Snow",
+    description: "Deep red glitter with snowflakes and soft festive accents.",
+    image: "https://i.imgur.com/HeKyhDy.jpeg"
   },
   {
-    name: "Snowy Bows",
-    description: "Milky pink winter nails with snowflakes, bows, and soft sparkle.",
-    image: "https://i.imgur.com/Q4AThdn.jpeg"
+    name: "Cozy Noel",
+    description: "Nude and red Christmas nails with a warm, delicate holiday feel.",
+    image: "https://i.imgur.com/Hyw7FxI.jpeg"
   },
   {
-    name: "Monet Bloom",
-    description: "Elegant sheer nails with soft pastel florals and vintage-inspired art.",
-    image: "https://i.imgur.com/uy8KgCw.jpeg"
+    name: "Candy Ribbon",
+    description: "Elegant nude-red nails with bows, stripes, and classic Christmas charm.",
+    image: "https://i.imgur.com/n1KZFTq.jpeg"
   },
     {
-    name: "Rose Gold Sparkle",
-    description: "Rosy shimmer with delicate floral 3D accents and a glam glow.",
-    image: "https://i.imgur.com/Byld2tF.jpeg"
+    name: "Ruby Frost",
+    description: "Bold red French tips with snowflakes and a glossy winter look.",
+    image: "https://i.imgur.com/SzLoZit.jpeg"
   },
   {
-    name: "Holiday Reindeer",
-    description: "Cute nude-pink nails with gold accents and festive snowflake details.",
-    image: "https://i.imgur.com/gVIOvV9.jpeg"
+    name: "Ruby Snowflake",
+    description: "Deep red sparkle nails with elegant snowflake accents and luxe gold details.",
+    image: "https://i.imgur.com/mD9Lhi2.jpeg"
   },
   {
-    name: "Glazed Cat Eye",
-    description: "Soft pink shimmer with a glossy, dreamy pearl finish.",
-    image: "https://i.imgur.com/v5temP8.jpeg"
+    name: "White Frost",
+    description: "Soft nude and white nails with red tips, bows, and delicate festive crystal accents.",
+    image: "https://i.imgur.com/X4SzJRm.jpeg"
   }
 ];
 
